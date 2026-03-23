@@ -1,0 +1,44 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "description": "Join the numbers and get to the 2048 tile!",
+    "iframeUrl": "https://play2048.co/",
+    "thumbnail": "https://picsum.photos/seed/2048/400/300"
+  },
+  {
+    "id": "tetris",
+    "title": "Tetris",
+    "description": "Classic block-stacking puzzle game.",
+    "iframeUrl": "https://tetris.com/play-tetris",
+    "thumbnail": "https://picsum.photos/seed/tetris/400/300"
+  },
+  {
+    "id": "pacman",
+    "title": "Google Pac-Man",
+    "description": "The classic arcade game in your browser.",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "thumbnail": "https://picsum.photos/seed/pacman/400/300"
+  },
+  {
+    "id": "dino",
+    "title": "Chrome Dino Run",
+    "description": "The famous offline dinosaur game.",
+    "iframeUrl": "https://chromedino.com/",
+    "thumbnail": "https://picsum.photos/seed/dino/400/300"
+  },
+  {
+    "id": "flappybird",
+    "title": "Flappy Bird",
+    "description": "Fly through the pipes without crashing.",
+    "iframeUrl": "https://flappybird.io/",
+    "thumbnail": "https://picsum.photos/seed/flappy/400/300"
+  },
+  {
+    "id": "snake",
+    "title": "Snake Game",
+    "description": "Eat the apples and grow longer.",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "thumbnail": "https://picsum.photos/seed/snake/400/300"
+  }
+]
